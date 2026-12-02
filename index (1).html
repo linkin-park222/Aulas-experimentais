@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ponto de Encontro | Práticas Experimentais</title>
+<style>
+:root{--navy:#14243b;--blue:#2463eb;--cyan:#21b6c7;--bg:#f4f7fb;--ink:#182438;--muted:#65738a;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(115deg,#14243b,#1e4c85 65%,#168c9b);color:white;padding:20px max(5%,calc((100% - 1150px)/2)) 62px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:19px;display:flex;align-items:center;gap:10px}.logo{width:42px;height:42px;border-radius:13px;background:#ffffff20;display:grid;place-items:center;font-size:23px}
+nav a{color:#e8f3ff;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{max-width:1150px;margin:55px auto 0}.eyebrow{color:#8ce8e8;text-transform:uppercase;font-weight:700;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:13px 0;max-width:700px}.hero p{color:#e1ebf7;max-width:650px;line-height:1.7;font-size:16px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:10px;padding:13px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.primary{background:#fff;color:#17416d}.outline{border:1px solid #ffffff80;color:white;background:transparent}
+main{max-width:1150px;margin:-28px auto 60px;padding:0 20px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat,.panel,.subject,.post{background:white;border:1px solid #e6ebf2;border-radius:16px;box-shadow:0 7px 22px #152b4510}
+.stat{padding:18px 20px}.stat strong{font-size:24px;color:#1d5ca6;display:block}.stat span{font-size:13px;color:var(--muted)}
+.section{margin-top:42px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+h2{font-size:25px;margin:0 0 7px}.sub{color:var(--muted);margin:0;font-size:14px}
+.subjects{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.subject{padding:20px;transition:.2s}.subject:hover{transform:translateY(-3px)}.subject .emoji{font-size:30px}.subject h3{margin:12px 0 6px}.subject p{font-size:13px;color:var(--muted);line-height:1.5;min-height:40px}.subject a{font-size:13px;color:var(--blue);font-weight:700;text-decoration:none}
+.panel{padding:22px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.filter{border:1px solid #dce4ef;background:#fff;color:#536176;border-radius:30px;padding:9px 14px;cursor:pointer}.filter.active{background:#e8f0ff;border-color:#b7ceff;color:#2059bb;font-weight:700}
+.posts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.post{padding:18px;box-shadow:none}.tag{font-size:11px;font-weight:700;padding:5px 9px;border-radius:20px;background:#eaf3ff;color:#2459a6}.post h3{margin:14px 0 7px;font-size:18px}.post p{color:var(--muted);font-size:14px;line-height:1.55}.meta{font-size:12px;color:#8591a2;margin-top:14px}
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:700;color:#48566a}input,select,textarea{width:100%;padding:12px;border:1px solid #dce4ef;border-radius:9px;font:inherit;background:white;color:var(--ink)}textarea{min-height:105px;resize:vertical}.submit{background:var(--blue);color:white;margin-top:14px}.note{background:#eaf7f8;border-radius:12px;padding:18px;color:#24566a;line-height:1.6;font-size:14px}.note strong{display:block;margin-bottom:5px}
+footer{background:#14243b;color:#d7e2ef;padding:28px 20px;text-align:center;font-size:13px}footer strong{color:white}
+@media(max-width:800px){.subjects{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.hero{margin-top:38px}}
+@media(max-width:560px){nav a{margin:0 10px 0 0}.stats{grid-template-columns:1fr}.posts{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.subjects{gap:10px}.subject{padding:15px}}
+
+.video-preview{margin-top:14px}.video-preview video{width:100%;max-height:360px;border-radius:12px;background:#0f172a}.video-url{margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+<nav>
+ <div class="brand"><div class="logo">🔬</div> PONTO DE ENCONTRO</div>
+ <div><a href="#inicio">Início</a><a href="#disciplinas">Disciplinas</a><a href="#publicacoes">Publicações</a><a href="#compartilhar">Compartilhar</a></div>
+</nav>
+<div class="hero" id="inicio">
+ <div class="eyebrow">Ciência • Conhecimento • Colaboração</div>
+ <h1>Aprender na prática. Compartilhar descobertas.</h1>
+ <p>Um espaço de encontro entre estudantes e professores para explorar ideias, realizar experimentos e compartilhar conhecimentos de Física, Química, Biologia e Matemática.</p>
+ <div class="actions"><a class="btn primary" href="#disciplinas">Explorar disciplinas</a><a class="btn outline" href="#compartilhar">Compartilhar conteúdo +</a></div>
+</div>
+</header>
+<main>
+ <div class="stats">
+  <div class="stat"><strong>04</strong><span>Áreas do conhecimento</span></div>
+  <div class="stat"><strong>01</strong><span>Comunidade de aprendizagem</span></div>
+  <div class="stat"><strong>∞</strong><span>Possibilidades de descobrir</span></div>
+ </div>
+ <section class="section" id="disciplinas">
+  <div class="section-head"><div><h2>Explore as disciplinas</h2><p class="sub">Escolha uma área e descubra conteúdos e práticas.</p></div></div>
+  <div class="subjects">
+   <article class="subject"><div class="emoji">⚡</div><h3>Física</h3><p>Movimento, energia, luz, eletricidade e fenômenos do cotidiano.</p><a href="#publicacoes" data-filter-link="Física">Ver conteúdos →</a></article>
+   <article class="subject"><div class="emoji">🧪</div><h3>Química</h3><p>Matéria, misturas, reações e transformações químicas.</p><a href="#publicacoes" data-filter-link="Química">Ver conteúdos →</a></article>
+   <article class="subject"><div class="emoji">🌱</div><h3>Biologia</h3><p>Vida, meio ambiente, corpo humano e biodiversidade.</p><a href="#publicacoes" data-filter-link="Biologia">Ver conteúdos →</a></article>
+   <article class="subject"><div class="emoji">📐</div><h3>Matemática</h3><p>Desafios, medidas, formas, cálculos e aplicações práticas.</p><a href="#publicacoes" data-filter-link="Matemática">Ver conteúdos →</a></article>
+  </div>
+ </section>
+ <section class="section" id="publicacoes">
+  <div class="section-head"><div><h2>Mural de conhecimentos</h2><p class="sub">Exemplos de conteúdos que podem ser compartilhados pela comunidade.</p></div></div>
+  <div class="panel">
+   <div class="filters"><button class="filter active" data-filter="Todas">Todas</button><button class="filter" data-filter="Física">Física</button><button class="filter" data-filter="Química">Química</button><button class="filter" data-filter="Biologia">Biologia</button><button class="filter" data-filter="Matemática">Matemática</button></div>
+   <div class="posts" id="posts">
+    <article class="post" data-subject="Física"><span class="tag">Física • Experimento</span><h3>Como funciona a reflexão da luz?</h3><p>Uma atividade para observar como a luz se comporta ao encontrar diferentes superfícies.</p><div class="meta">Publicado pela comunidade • Exemplo</div></article>
+    <article class="post" data-subject="Química"><span class="tag">Química • Investigação</span><h3>Transformações da matéria</h3><p>Vamos identificar mudanças físicas e químicas em situações do nosso dia a dia.</p><div class="meta">Publicado pela comunidade • Exemplo</div></article>
+    <article class="post" data-subject="Biologia"><span class="tag">Biologia • Observação</span><h3>Conhecendo as células</h3><p>Um convite para estudar as estruturas que formam os seres vivos.</p><div class="meta">Publicado pela comunidade • Exemplo</div></article>
+    <article class="post" data-subject="Matemática"><span class="tag">Matemática • Aplicação</span><h3>A matemática nas medidas</h3><p>Como usar cálculos, proporções e geometria em atividades práticas.</p><div class="meta">Publicado pela comunidade • Exemplo</div></article>
+   </div>
+  </div>
+ </section>
+ <section class="section" id="compartilhar">
+  <div class="section-head"><div><h2>Compartilhe seu conhecimento</h2><p class="sub">Estudantes e professores podem adicionar uma publicação neste mural de demonstração.</p></div></div>
+  <div class="two">
+   <div class="panel">
+    <form id="publishForm">
+     <div class="form-grid">
+      <div class="field"><label for="author">Seu nome</label><input id="author" required placeholder="Nome do estudante ou professor"></div>
+      <div class="field"><label for="role">Você é</label><select id="role"><option>Estudante</option><option>Professor(a)</option></select></div>
+      <div class="field"><label for="subject">Disciplina</label><select id="subject"><option>Física</option><option>Química</option><option>Biologia</option><option>Matemática</option></select></div>
+      <div class="field"><label for="kind">Tipo de publicação</label><select id="kind"><option>Conteúdo estudado</option><option>Experimento</option><option>Atividade prática</option><option>Projeto</option><option>Vídeo ou apresentação</option></select></div>
+      <div class="field full"><label for="title">Título</label><input id="title" required placeholder="Dê um título para sua publicação"></div>
+      <div class="field full"><label for="description">Descrição</label><textarea id="description" required placeholder="Conte o que foi estudado, realizado ou descoberto..."></textarea></div><div class="field full"><label for="video">Vídeo da aula (opcional)</label><input id="video" type="file" accept="video/*"><small style="color:var(--muted)">Escolha um vídeo do celular ou computador para adicionar à publicação.</small><div id="videoPreview" class="video-preview"></div></div>
+     </div>
+     <button class="btn submit" type="submit">Publicar no mural +</button>
+    </form>
+   </div>
+   <aside class="note"><strong>💡 Um espaço construído por todos</strong>Compartilhe resumos, experiências realizadas com orientação do professor, registros de aulas, fotos, vídeos e resultados de projetos.<br><br><strong>🤝 Aprender juntos</strong>Troque ideias, faça perguntas e valorize as descobertas de cada turma.</aside>
+  </div>
+ </section>
+</main>
+<footer><strong>PONTO DE ENCONTRO</strong><br>Práticas Experimentais • Física • Química • Biologia • Matemática<br><br>Um espaço de aprendizagem, colaboração e descobertas.</footer>
+<script>
+const filters=document.querySelectorAll('.filter');
+function applyFilter(value){
+ filters.forEach(b=>b.classList.toggle('active',b.dataset.filter===value));
+ document.querySelectorAll('.post').forEach(p=>p.style.display=(value==='Todas'||p.dataset.subject===value)?'block':'none');
+}
+filters.forEach(b=>b.addEventListener('click',()=>applyFilter(b.dataset.filter)));
+document.querySelectorAll('[data-filter-link]').forEach(a=>a.addEventListener('click',()=>applyFilter(a.dataset.filterLink)));
+document.getElementById('video').addEventListener('change',e=>{
+  const file=e.target.files[0], box=document.getElementById('videoPreview');
+  box.innerHTML='';
+  if(file){
+    const v=document.createElement('video');v.controls=true;v.preload='metadata';v.src=URL.createObjectURL(file);
+    box.appendChild(v);
+  }
+});
+document.getElementById('publishForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const author=document.getElementById('author').value.trim();
+ const role=document.getElementById('role').value;
+ const subject=document.getElementById('subject').value;
+ const kind=document.getElementById('kind').value;
+ const title=document.getElementById('title').value.trim();
+ const description=document.getElementById('description').value.trim();
+  const videoFile=document.getElementById('video').files[0];
+ const card=document.createElement('article');card.className='post';card.dataset.subject=subject;
+ const tag=document.createElement('span');tag.className='tag';tag.textContent=subject+' • '+kind;
+ const h=document.createElement('h3');h.textContent=title;
+ const p=document.createElement('p');p.textContent=description;
+ const meta=document.createElement('div');meta.className='meta';meta.textContent='Por '+author+' • '+role;
+ card.append(tag,h,p,meta);document.getElementById('posts').prepend(card);
+ e.target.reset();applyFilter('Todas');
+ document.getElementById('publicacoes').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>
